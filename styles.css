@@ -1,0 +1,19 @@
+@charset "UTF-8";
+
+body {
+    background-color: #f0f0f0;
+    font-family: Arial, sans-serif; 
+}
+
+.sprite {
+    width: 100px; 
+    height: 100px; 
+    background-image: url('couldron_sprite_rsz.png'); 
+    animation: play 1s steps(10) infinite; 
+}
+
+@keyframes play {
+    0% { background-position: 0 0; }
+    100% { background-position: -1000px 0; }
+}
+  
